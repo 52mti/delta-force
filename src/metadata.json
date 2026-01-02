@@ -1,0 +1,7 @@
+{
+  "name": "Delta Escort - Tactical Services",
+  "description": "A high-end tactical gaming service platform for extraction shooters, providing escort, loot runs, and professional duo services with a dark tactical aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
